@@ -1,0 +1,392 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- XML声明，指定版本为1.0，编码为UTF-8 -->
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:wpml="http://www.dji.com/wpmz/1.0.6">
+<!-- KML根元素，指定命名空间为OpenGIS的KML 2.2标准，以及大疆的WPML扩展命名空间(版本1.0.6) -->
+  <Document>
+  <!-- KML文档容器 -->
+    <wpml:author>王超</wpml:author>
+    <!-- 航线作者：王超 -->
+    <wpml:createTime>0</wpml:createTime>
+    <!-- 创建时间戳：0（未设置） -->
+    <wpml:updateTime>1757750467310</wpml:updateTime>
+    <!-- 更新时间戳：1757750467310（对应的日期时间） -->
+    <wpml:missionConfig>
+    <!-- 任务配置开始 -->
+      <wpml:flyToWaylineMode>safely</wpml:flyToWaylineMode>
+      <!-- 飞往航线模式：安全模式（安全地飞往第一个航点） -->
+      <wpml:finishAction>goHome</wpml:finishAction>
+      <!-- 任务完成后的动作：返航 -->
+      <wpml:exitOnRCLost>goContinue</wpml:exitOnRCLost>
+      <!-- 失去遥控器信号时：继续执行任务 -->
+      <wpml:executeRCLostAction>goBack</wpml:executeRCLostAction>
+      <!-- 执行失控动作：返回 -->
+      <wpml:takeOffSecurityHeight>100</wpml:takeOffSecurityHeight>
+      <!-- 安全起飞高度：100米 -->
+      <wpml:takeOffRefPoint>45.721920,126.623284,156.626852</wpml:takeOffRefPoint>
+      <!-- 起飞参考点（经纬度和高度）：北纬45.721920度，东经126.623284度，海拔156.626852米 -->
+      <wpml:takeOffRefPointAGLHeight>0</wpml:takeOffRefPointAGLHeight>
+      <!-- 起飞参考点相对地面高度：0米 -->
+      <wpml:globalTransitionalSpeed>15</wpml:globalTransitionalSpeed>
+      <!-- 全局过渡速度：15米/秒 -->
+      <wpml:globalRTHHeight>100</wpml:globalRTHHeight>
+      <!-- 全局返航高度：100米 -->
+      <wpml:droneInfo>
+      <!-- 无人机信息开始 -->
+        <wpml:droneEnumValue>100</wpml:droneEnumValue>
+        <!-- 无人机型号枚举值：100（特定无人机型号） -->
+        <wpml:droneSubEnumValue>1</wpml:droneSubEnumValue>
+        <!-- 无人机子型号枚举值：1（特定子型号） -->
+      </wpml:droneInfo>
+      <!-- 无人机信息结束 -->
+      <wpml:waylineAvoidLimitAreaMode>0</wpml:waylineAvoidLimitAreaMode>
+      <!-- 航线避开限制区域模式：0（可能表示不避开） -->
+      <wpml:payloadInfo>
+      <!-- 负载信息开始 -->
+        <wpml:payloadEnumValue>99</wpml:payloadEnumValue>
+        <!-- 负载枚举值：99（特定负载类型） -->
+        <wpml:payloadSubEnumValue>0</wpml:payloadSubEnumValue>
+        <!-- 负载子枚举值：0（特定子类型） -->
+        <wpml:payloadPositionIndex>0</wpml:payloadPositionIndex>
+        <!-- 负载位置索引：0 -->
+      </wpml:payloadInfo>
+      <!-- 负载信息结束 -->
+    </wpml:missionConfig>
+    <!-- 任务配置结束 -->
+    <Folder>
+    <!-- 文件夹容器开始 -->
+      <wpml:templateType>waypoint</wpml:templateType>
+      <!-- 模板类型：航点 -->
+      <wpml:templateId>0</wpml:templateId>
+      <!-- 模板ID：0 -->
+      <wpml:waylineCoordinateSysParam>
+      <!-- 航线坐标系参数开始 -->
+        <wpml:coordinateMode>WGS84</wpml:coordinateMode>
+        <!-- 坐标模式：WGS84坐标系 -->
+        <wpml:heightMode>aboveGroundLevel</wpml:heightMode>
+        <!-- 高度模式：相对地面高度 -->
+      </wpml:waylineCoordinateSysParam>
+      <!-- 航线坐标系参数结束 -->
+      <wpml:autoFlightSpeed>10</wpml:autoFlightSpeed>
+      <!-- 自动飞行速度：10米/秒 -->
+      <wpml:globalHeight>280.1</wpml:globalHeight>
+      <!-- 全局高度：280.1米 -->
+      <wpml:caliFlightEnable>0</wpml:caliFlightEnable>
+      <!-- 校准飞行启用：0（禁用） -->
+      <wpml:gimbalPitchMode>manual</wpml:gimbalPitchMode>
+      <!-- 云台俯仰模式：手动 -->
+      <wpml:globalWaypointHeadingParam>
+      <!-- 全局航点航向参数开始 -->
+        <wpml:waypointHeadingMode>followWayline</wpml:waypointHeadingMode>
+        <!-- 航点航向模式：跟随航线方向 -->
+        <wpml:waypointHeadingAngle>0</wpml:waypointHeadingAngle>
+        <!-- 航点航向角度：0度 -->
+        <wpml:waypointPoiPoint>0.000000,0.000000,0.000000</wpml:waypointPoiPoint>
+        <!-- 航点POI点（经纬度和高度）：全零（未设置） -->
+        <wpml:waypointHeadingPathMode>followBadArc</wpml:waypointHeadingPathMode>
+        <!-- 航点航向路径模式：跟随劣弧 -->
+        <wpml:waypointHeadingPoiIndex>0</wpml:waypointHeadingPoiIndex>
+        <!-- 航点航向POI索引：0 -->
+      </wpml:globalWaypointHeadingParam>
+      <!-- 全局航点航向参数结束 -->
+      <wpml:globalWaypointTurnMode>toPointAndStopWithDiscontinuityCurvature</wpml:globalWaypointTurnMode>
+      <!-- 全局航点转弯模式：到达点并停止，使用不连续曲率 -->
+      <wpml:globalUseStraightLine>1</wpml:globalUseStraightLine>
+      <!-- 全局使用直线：1（启用） -->
+      <Placemark>
+      <!-- 地标对象开始（第一个航点） -->
+        <Point>
+        <!-- 点几何对象开始 -->
+          <coordinates>
+            126.624521796,45.720478554
+          </coordinates>
+          <!-- 坐标：东经126.624521796度，北纬45.720478554度 -->
+        </Point>
+        <!-- 点几何对象结束 -->
+        <wpml:index>0</wpml:index>
+        <!-- 航点索引：0 -->
+        <wpml:ellipsoidHeight>434.299718357245</wpml:ellipsoidHeight>
+        <!-- 椭球高度：434.299718357245米 -->
+        <wpml:height>280.1</wpml:height>
+        <!-- 高度：280.1米 -->
+        <wpml:waypointSpeed>10</wpml:waypointSpeed>
+        <!-- 航点速度：10米/秒 -->
+        <wpml:waypointHeadingParam>
+        <!-- 航点航向参数开始 -->
+          <wpml:waypointHeadingMode>followWayline</wpml:waypointHeadingMode>
+          <!-- 航点航向模式：跟随航线方向 -->
+          <wpml:waypointHeadingAngle>0</wpml:waypointHeadingAngle>
+          <!-- 航点航向角度：0度 -->
+          <wpml:waypointPoiPoint>0.000000,0.000000,0.000000</wpml:waypointPoiPoint>
+          <!-- 航点POI点：全零（未设置） -->
+          <wpml:waypointHeadingPathMode>followBadArc</wpml:waypointHeadingPathMode>
+          <!-- 航点航向路径模式：跟随劣弧 -->
+          <wpml:waypointHeadingPoiIndex>0</wpml:waypointHeadingPoiIndex>
+          <!-- 航点航向POI索引：0 -->
+        </wpml:waypointHeadingParam>
+        <!-- 航点航向参数结束 -->
+        <wpml:waypointTurnParam>
+        <!-- 航点转弯参数开始 -->
+          <wpml:waypointTurnMode>toPointAndStopWithDiscontinuityCurvature</wpml:waypointTurnMode>
+          <!-- 航点转弯模式：到达点并停止，使用不连续曲率 -->
+          <wpml:waypointTurnDampingDist>0.2</wpml:waypointTurnDampingDist>
+          <!-- 航点转弯阻尼距离：0.2米 -->
+        </wpml:waypointTurnParam>
+        <!-- 航点转弯参数结束 -->
+        <wpml:useGlobalHeight>1</wpml:useGlobalHeight>
+        <!-- 使用全局高度：1（启用） -->
+        <wpml:useGlobalSpeed>1</wpml:useGlobalSpeed>
+        <!-- 使用全局速度：1（启用） -->
+        <wpml:useGlobalHeadingParam>1</wpml:useGlobalHeadingParam>
+        <!-- 使用全局航向参数：1（启用） -->
+        <wpml:useGlobalTurnParam>1</wpml:useGlobalTurnParam>
+        <!-- 使用全局转弯参数：1（启用） -->
+        <wpml:useStraightLine>1</wpml:useStraightLine>
+        <!-- 使用直线：1（启用） -->
+        <wpml:actionGroup>
+        <!-- 动作组开始 -->
+          <wpml:actionGroupId>0</wpml:actionGroupId>
+          <!-- 动作组ID：0 -->
+          <wpml:actionGroupStartIndex>0</wpml:actionGroupStartIndex>
+          <!-- 动作组开始索引：0 -->
+          <wpml:actionGroupEndIndex>0</wpml:actionGroupEndIndex>
+          <!-- 动作组结束索引：0 -->
+          <wpml:actionGroupMode>sequence</wpml:actionGroupMode>
+          <!-- 动作组模式：顺序执行 -->
+          <wpml:actionTrigger>
+          <!-- 动作触发器开始 -->
+            <wpml:actionTriggerType>reachPoint</wpml:actionTriggerType>
+            <!-- 动作触发类型：到达点时触发 -->
+          </wpml:actionTrigger>
+          <!-- 动作触发器结束 -->
+          <wpml:action>
+          <!-- 动作1开始 -->
+            <wpml:actionId>0</wpml:actionId>
+            <!-- 动作ID：0 -->
+            <wpml:actionActuatorFunc>gimbalRotate</wpml:actionActuatorFunc>
+            <!-- 动作执行函数：云台旋转 -->
+            <wpml:actionActuatorFuncParam>
+            <!-- 动作执行函数参数开始 -->
+              <wpml:gimbalHeadingYawBase>north</wpml:gimbalHeadingYawBase>
+              <!-- 云台航向偏航基准：北向 -->
+              <wpml:gimbalRotateMode>absoluteAngle</wpml:gimbalRotateMode>
+              <!-- 云台旋转模式：绝对角度 -->
+              <wpml:gimbalPitchRotateEnable>1</wpml:gimbalPitchRotateEnable>
+              <!-- 云台俯仰旋转启用：1（启用） -->
+              <wpml:gimbalPitchRotateAngle>-90</wpml:gimbalPitchRotateAngle>
+              <!-- 云台俯仰旋转角度：-90度（向下垂直） -->
+              <wpml:gimbalRollRotateEnable>0</wpml:gimbalRollRotateEnable>
+              <!-- 云台横滚旋转启用：0（禁用） -->
+              <wpml:gimbalRollRotateAngle>0</wpml:gimbalRollRotateAngle>
+              <!-- 云台横滚旋转角度：0度 -->
+              <wpml:gimbalYawRotateEnable>0</wpml:gimbalYawRotateEnable>
+              <!-- 云台偏航旋转启用：0（禁用） -->
+              <wpml:gimbalYawRotateAngle>0</wpml:gimbalYawRotateAngle>
+              <!-- 云台偏航旋转角度：0度 -->
+              <wpml:gimbalRotateTimeEnable>0</wpml:gimbalRotateTimeEnable>
+              <!-- 云台旋转时间启用：0（禁用） -->
+              <wpml:gimbalRotateTime>0</wpml:gimbalRotateTime>
+              <!-- 云台旋转时间：0秒 -->
+              <wpml:payloadPositionIndex>0</wpml:payloadPositionIndex>
+              <!-- 负载位置索引：0 -->
+            </wpml:actionActuatorFuncParam>
+            <!-- 动作执行函数参数结束 -->
+          </wpml:action>
+          <!-- 动作1结束 -->
+          <wpml:action>
+          <!-- 动作2开始 -->
+            <wpml:actionId>1</wpml:actionId>
+            <!-- 动作ID：1 -->
+            <wpml:actionActuatorFunc>zoom</wpml:actionActuatorFunc>
+            <!-- 动作执行函数：变焦 -->
+            <wpml:actionActuatorFuncParam>
+            <!-- 动作执行函数参数开始 -->
+              <wpml:focalLength>24</wpml:focalLength>
+              <!-- 焦距：24mm -->
+              <wpml:isUseFocalFactor>0</wpml:isUseFocalFactor>
+              <!-- 使用焦距因子：0（禁用） -->
+              <wpml:payloadPositionIndex>0</wpml:payloadPositionIndex>
+              <!-- 负载位置索引：0 -->
+            </wpml:actionActuatorFuncParam>
+            <!-- 动作执行函数参数结束 -->
+          </wpml:action>
+          <!-- 动作2结束 -->
+          <wpml:action>
+          <!-- 动作3开始 -->
+            <wpml:actionId>2</wpml:actionId>
+            <!-- 动作ID：2 -->
+            <wpml:actionActuatorFunc>takePhoto</wpml:actionActuatorFunc>
+            <!-- 动作执行函数：拍照 -->
+            <wpml:actionActuatorFuncParam>
+            <!-- 动作执行函数参数开始 -->
+              <wpml:payloadPositionIndex>0</wpml:payloadPositionIndex>
+              <!-- 负载位置索引：0 -->
+              <wpml:useGlobalPayloadLensIndex>1</wpml:useGlobalPayloadLensIndex>
+              <!-- 使用全局负载镜头索引：1（启用） -->
+            </wpml:actionActuatorFuncParam>
+            <!-- 动作执行函数参数结束 -->
+          </wpml:action>
+          <!-- 动作3结束 -->
+          <wpml:action>
+          <!-- 动作4开始 -->
+            <wpml:actionId>3</wpml:actionId>
+            <!-- 动作ID：3 -->
+            <wpml:actionActuatorFunc>panoShot</wpml:actionActuatorFunc>
+            <!-- 动作执行函数：全景拍摄 -->
+            <wpml:actionActuatorFuncParam>
+            <!-- 动作执行函数参数开始 -->
+              <wpml:payloadPositionIndex>0</wpml:payloadPositionIndex>
+              <!-- 负载位置索引：0 -->
+              <wpml:useGlobalPayloadLensIndex>0</wpml:useGlobalPayloadLensIndex>
+              <!-- 使用全局负载镜头索引：0（禁用） -->
+              <wpml:actionUUID>b5a020bb-2a5e-4955-90d0-785c9d10f676</wpml:actionUUID>
+              <!-- 动作UUID：b5a020bb-2a5e-4955-90d0-785c9d10f676 -->
+              <wpml:panoShotSubMode>panoShot_360</wpml:panoShotSubMode>
+              <!-- 全景拍摄子模式：360度全景 -->
+            </wpml:actionActuatorFuncParam>
+            <!-- 动作执行函数参数结束 -->
+          </wpml:action>
+          <!-- 动作4结束 -->
+          <wpml:action>
+          <!-- 动作5开始 -->
+            <wpml:actionId>4</wpml:actionId>
+            <!-- 动作ID：4 -->
+            <wpml:actionActuatorFunc>orientedShoot</wpml:actionActuatorFunc>
+            <!-- 动作执行函数：定向拍摄 -->
+            <wpml:actionActuatorFuncParam>
+            <!-- 动作执行函数参数开始 -->
+              <wpml:gimbalPitchRotateAngle>-90</wpml:gimbalPitchRotateAngle>
+              <!-- 云台俯仰旋转角度：-90度 -->
+              <wpml:gimbalRollRotateAngle>0</wpml:gimbalRollRotateAngle>
+              <!-- 云台横滚旋转角度：0度 -->
+              <wpml:gimbalYawRotateAngle>0</wpml:gimbalYawRotateAngle>
+              <!-- 云台偏航旋转角度：0度 -->
+              <wpml:focusX>0</wpml:focusX>
+              <!-- 焦点X坐标：0 -->
+              <wpml:focusY>0</wpml:focusY>
+              <!-- 焦点Y坐标：0 -->
+              <wpml:focusRegionWidth>0</wpml:focusRegionWidth>
+              <!-- 焦点区域宽度：0 -->
+              <wpml:focusRegionHeight>0</wpml:focusRegionHeight>
+              <!-- 焦点区域高度：0 -->
+              <wpml:focalLength>24</wpml:focalLength>
+              <!-- 焦距：24mm -->
+              <wpml:aircraftHeading>0</wpml:aircraftHeading>
+              <!-- 飞机航向：0度 -->
+              <wpml:accurateFrameValid>0</wpml:accurateFrameValid>
+              <!-- 精确帧有效：0（无效） -->
+              <wpml:payloadPositionIndex>0</wpml:payloadPositionIndex>
+              <!-- 负载位置索引：0 -->
+              <wpml:useGlobalPayloadLensIndex>1</wpml:useGlobalPayloadLensIndex>
+              <!-- 使用全局负载镜头索引：1（启用） -->
+              <wpml:targetAngle>0</wpml:targetAngle>
+              <!-- 目标角度：0度 -->
+              <wpml:actionUUID>201ecbbb-0377-4a44-83e2-6fede2ddecba</wpml:actionUUID>
+              <!-- 动作UUID：201ecbbb-0377-4a44-83e2-6fede2ddecba -->
+              <wpml:imageWidth>0</wpml:imageWidth>
+              <!-- 图像宽度：0 -->
+              <wpml:imageHeight>0</wpml:imageHeight>
+              <!-- 图像高度：0 -->
+              <wpml:AFPos>0</wpml:AFPos>
+              <!-- 自动对焦位置：0 -->
+              <wpml:gimbalPort>0</wpml:gimbalPort>
+              <!-- 云台端口：0 -->
+              <wpml:orientedCameraType>99</wpml:orientedCameraType>
+              <!-- 定向相机类型：99（特定类型） -->
+              <wpml:orientedFilePath>ea7556b1-9d93-40c4-94ce-76237abfe414</wpml:orientedFilePath>
+              <!-- 定向文件路径：ea7556b1-9d93-40c4-94ce-76237abfe414 -->
+              <wpml:orientedFileMD5/>
+              <!-- 定向文件MD5：空 -->
+              <wpml:orientedFileSize>0</wpml:orientedFileSize>
+              <!-- 定向文件大小：0字节 -->
+              <wpml:orientedPhotoMode>normalPhoto</wpml:orientedPhotoMode>
+              <!-- 定向拍摄模式：普通照片 -->
+            </wpml:actionActuatorFuncParam>
+            <!-- 动作执行函数参数结束 -->
+          </wpml:action>
+          <!-- 动作5结束 -->
+        </wpml:actionGroup>
+        <!-- 动作组结束 -->
+        <wpml:isRisky>0</wpml:isRisky>
+        <!-- 是否有风险：0（无风险） -->
+      </Placemark>
+      <!-- 地标对象结束（第一个航点） -->
+      <Placemark>
+      <!-- 地标对象开始（第二个航点） -->
+        <Point>
+        <!-- 点几何对象开始 -->
+          <coordinates>
+            126.624090267,45.72014698
+          </coordinates>
+          <!-- 坐标：东经126.624090267度，北纬45.72014698度 -->
+        </Point>
+        <!-- 点几何对象结束 -->
+        <wpml:index>1</wpml:index>
+        <!-- 航点索引：1 -->
+        <wpml:ellipsoidHeight>435.159041930648</wpml:ellipsoidHeight>
+        <!-- 椭球高度：435.159041930648米 -->
+        <wpml:height>280.1</wpml:height>
+        <!-- 高度：280.1米 -->
+        <wpml:waypointSpeed>10</wpml:waypointSpeed>
+        <!-- 航点速度：10米/秒 -->
+        <wpml:waypointHeadingParam>
+        <!-- 航点航向参数开始 -->
+          <wpml:waypointHeadingMode>followWayline</wpml:waypointHeadingMode>
+          <!-- 航点航向模式：跟随航线方向 -->
+          <wpml:waypointHeadingAngle>0</wpml:waypointHeadingAngle>
+          <!-- 航点航向角度：0度 -->
+          <wpml:waypointPoiPoint>0.000000,0.000000,0.000000</wpml:waypointPoiPoint>
+          <!-- 航点POI点：全零（未设置） -->
+          <wpml:waypointHeadingPathMode>followBadArc</wpml:waypointHeadingPathMode>
+          <!-- 航点航向路径模式：跟随劣弧 -->
+          <wpml:waypointHeadingPoiIndex>0</wpml:waypointHeadingPoiIndex>
+          <!-- 航点航向POI索引：0 -->
+        </wpml:waypointHeadingParam>
+        <!-- 航点航向参数结束 -->
+        <wpml:waypointTurnParam>
+        <!-- 航点转弯参数开始 -->
+          <wpml:waypointTurnMode>toPointAndStopWithDiscontinuityCurvature</wpml:waypointTurnMode>
+          <!-- 航点转弯模式：到达点并停止，使用不连续曲率 -->
+          <wpml:waypointTurnDampingDist>0.2</wpml:waypointTurnDampingDist>
+          <!-- 航点转弯阻尼距离：0.2米 -->
+        </wpml:waypointTurnParam>
+        <!-- 航点转弯参数结束 -->
+        <wpml:useGlobalHeight>1</wpml:useGlobalHeight>
+        <!-- 使用全局高度：1（启用） -->
+        <wpml:useGlobalSpeed>1</wpml:useGlobalSpeed>
+        <!-- 使用全局速度：1（启用） -->
+        <wpml:useGlobalHeadingParam>1</wpml:useGlobalHeadingParam>
+        <!-- 使用全局航向参数：1（启用） -->
+        <wpml:useGlobalTurnParam>1</wpml:useGlobalTurnParam>
+        <!-- 使用全局转弯参数：1（启用） -->
+        <wpml:useStraightLine>1</wpml:useStraightLine>
+        <!-- 使用直线：1（启用） -->
+        <wpml:isRisky>0</wpml:isRisky>
+        <!-- 是否有风险：0（无风险） -->
+      </Placemark>
+      <!-- 地标对象结束（第二个航点） -->
+      <wpml:payloadParam>
+      <!-- 负载参数开始 -->
+        <wpml:payloadPositionIndex>0</wpml:payloadPositionIndex>
+        <!-- 负载位置索引：0 -->
+        <wpml:focusMode>firstPoint</wpml:focusMode>
+        <!-- 对焦模式：第一个点 -->
+        <wpml:meteringMode>average</wpml:meteringMode>
+        <!-- 测光模式：平均测光 -->
+        <wpml:returnMode>singleReturnStrongest</wpml:returnMode>
+        <!-- 返回模式：单返回最强 -->
+        <wpml:samplingRate>240000</wpml:samplingRate>
+        <!-- 采样率：240000Hz -->
+        <wpml:scanningMode>repetitive</wpml:scanningMode>
+        <!-- 扫描模式：重复扫描 -->
+        <wpml:imageFormat>visable</wpml:imageFormat>
+        <!-- 图像格式：可见光 -->
+        <wpml:photoSize/>
+        <!-- 照片尺寸：空 -->
+      </wpml:payloadParam>
+      <!-- 负载参数结束 -->
+    </Folder>
+    <!-- 文件夹容器结束 -->
+  </Document>
+  <!-- KML文档容器结束 -->
+</kml>
+<!-- KML根元素结束 -->

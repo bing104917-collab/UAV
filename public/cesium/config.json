@@ -1,0 +1,20 @@
+{
+  "homeButton": false,
+  "sceneModePicker": false,
+  "baseLayerPicker": false,
+  "geocoder": false,
+  "animation": false,
+  "timeline": false,
+  "fullscreenButton": false,
+  "vrButton": false,
+  "infoBox": false,
+  "selectionIndicator": false,
+  "navigationHelpButton": false,
+  "navigationInstructionsInitiallyVisible": false,
+  "skyBox": false,
+  "skyAtmosphere": false,
+  "requestRenderMode": true,
+  "maximumRenderTimeChange": "Infinity",
+  "imageryProvider": false,
+  "terrainProvider": false
+}

@@ -1,0 +1,41 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [127.203372302, 48.128150323]
+      },
+      "properties": {
+        "name": "八二林场部署点",
+        "price": 65000,
+        "count": 92
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [127.516322376, 48.061187457]
+      },
+      "properties": {
+        "name": "南北河林场部署点",
+        "price": 65000,
+        "count": 92
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [127.618334635, 47.978996809]
+      },
+      "properties": {
+        "name": "朝阳林场部署点",
+        "price": 65000,
+        "count": 92
+      }
+    }
+  ]
+}
